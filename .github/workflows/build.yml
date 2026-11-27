@@ -25,10 +25,12 @@ jobs:
         run: python3 tools/verify.py
       - name: Build the Forge mod
         run: gradle --no-daemon build
+      - name: Verify production mappings in the JAR
+        run: python3 tools/verify_jar.py build/libs/vice-city-0.1.1.jar
       - name: Upload the mod JAR
         uses: actions/upload-artifact@v4
         with:
           name: Vice-City-Forge-1.21.1
-          path: build/libs/vice-city-0.1.0.jar
+          path: build/libs/vice-city-0.1.1.jar
           if-no-files-found: error
 

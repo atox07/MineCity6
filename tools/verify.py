@@ -169,10 +169,16 @@ def config():
     assert read(RES / "data/vicecity/dimension_type/coast.json")["height"] == read(OUTPUT)["height"]
     workflow = (ROOT / ".github/workflows/build.yml").read_text(encoding="utf-8")
     trigger = workflow.split("\non:\n", 1)[1].split("\n\n", 1)[0]
-    assert trigger.strip() == "workflow_dispatch:" and "build/libs/vice-city-0.1.0.jar" in workflow
+    assert trigger.strip() == "workflow_dispatch:"
     assert len(list((ROOT / ".github/workflows").glob("*.yml"))) == 1
     build_script = (ROOT / "build.gradle").read_text(encoding="utf-8")
     assert "1.21.1-52.1.0" in build_script and "JavaLanguageVersion.of(21)" in build_script
+    version = re.search(r"^version = '([^']+)'$", build_script, re.M).group(1)
+    jar = f"build/libs/vice-city-{version}.jar"
+    assert f"run: python3 tools/verify_jar.py {jar}" in workflow and f"path: {jar}" in workflow
+    assert "reobf = false" in build_script and "reobfJar" not in build_script
+    metadata = (RES / "META-INF/mods.toml").read_text(encoding="utf-8")
+    assert f'version="{version}"' in metadata
     print("Configuration: Forge 52.1.0 / Minecraft 1.21.1 / Java 21, with manual-only CI.")
 
 

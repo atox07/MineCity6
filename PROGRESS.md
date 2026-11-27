@@ -1,5 +1,11 @@
 # Progress
 
+## 0.1.1
+
+- Fixed the Forge 52.1.0 startup linkage error by keeping official Mojang names in the distributed JAR.
+- Added a bytecode check before artifact upload to catch accidental SRG remapping.
+- Compiled the Java sources against the installed Forge 52.1.0 client libraries. The bytecode check passed on the resulting verification JAR and reproduced the exact rejected field on the 0.1.0 JAR. GitHub Actions and in-game startup still need a run.
+
 ## 0.1.0
 
 - Implemented the Forge 52.1.0 project for Minecraft 1.21.1 and Java 21.

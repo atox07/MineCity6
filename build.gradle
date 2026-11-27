@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'dev.vicecity'
-version = '0.1.0'
+version = '0.1.1'
 base { archivesName = 'vice-city' }
 
 java {
@@ -12,6 +12,7 @@ java {
 }
 minecraft {
     mappings channel: 'official', version: '1.21.1'
+    reobf = false
     runs {
         client { workingDirectory project.file('run') }
         server { workingDirectory project.file('run-server') }
@@ -28,8 +29,5 @@ dependencies {
 }
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
-}
-tasks.named('jar').configure {
-    finalizedBy 'reobfJar'
 }
 
