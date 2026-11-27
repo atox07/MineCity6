@@ -90,6 +90,10 @@ def texture(name, color, pattern):
                 value = [(188, 83, 58), (215, 169, 62), (81, 148, 114), (229, 209, 165)][(x // 3 + y // 5) % 4]
                 if x % 3 == 0 or y % 5 == 0:
                     value = (116, 82, 60)
+            if pattern == "fan":
+                radius = (x - 7.5) ** 2 + (y - 7.5) ** 2
+                if radius < 32:
+                    value = STEEL if (y % 2 == 0 or radius < 4) else (91, 113, 122)
             if pattern in SIGNS:
                 if min(x, y, 15 - x, 15 - y) == 1:
                     value = TEAL
@@ -155,6 +159,8 @@ OBJECTS = {
 }
 
 def main():
+    from metro_assets import catalog, extend
+    extend(CUBES, DETAILS, OBJECTS, SIGNS)
     names = {}
     for name, (rgb, pattern) in {**CUBES, **DETAILS}.items():
         texture(name, rgb, pattern)
@@ -169,9 +175,13 @@ def main():
         texture(name, STEEL, icon)
         model(name, [part(0,0,2,16,16,14,name,name)])
         names[name] = icon.title() + " Sign"
+    catalog()
     write("lang/en_us.json", {
         **{f"block.vicecity.{k}": v for k, v in names.items()},
+        "item.vicecity.city_catalog": "Vice City Catalog",
+        "item_group.vicecity.catalog": "Vice City",
         "command.vicecity.arrived": "Welcome to Vice City. You are at Aster Plaza.",
+        "command.vicecity.metro_arrived": "Welcome to Vice City. You are at Crownline Plaza.",
         "command.vicecity.unavailable": "The Vice City dimension is unavailable.",
         "command.vicecity.blocked": "The arrival plaza is obstructed. No safe landing was found.",
     })

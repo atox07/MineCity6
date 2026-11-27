@@ -1,0 +1,139 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "lamp_glass": "vicecity:block/lamp_glass",
+    "orange_paint": "vicecity:block/orange_paint",
+    "planter_stone": "vicecity:block/planter_stone",
+    "particle": "vicecity:block/lamp_glass"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        2
+      ],
+      "to": [
+        16,
+        5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#planter_stone"
+        },
+        "south": {
+          "texture": "#planter_stone"
+        },
+        "east": {
+          "texture": "#planter_stone"
+        },
+        "west": {
+          "texture": "#planter_stone"
+        },
+        "up": {
+          "texture": "#planter_stone"
+        },
+        "down": {
+          "texture": "#planter_stone"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        5,
+        5
+      ],
+      "to": [
+        16,
+        12,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#orange_paint"
+        },
+        "south": {
+          "texture": "#orange_paint"
+        },
+        "east": {
+          "texture": "#orange_paint"
+        },
+        "west": {
+          "texture": "#orange_paint"
+        },
+        "up": {
+          "texture": "#orange_paint"
+        },
+        "down": {
+          "texture": "#orange_paint"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        9,
+        4
+      ],
+      "to": [
+        4,
+        11,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lamp_glass"
+        },
+        "south": {
+          "texture": "#lamp_glass"
+        },
+        "east": {
+          "texture": "#lamp_glass"
+        },
+        "west": {
+          "texture": "#lamp_glass"
+        },
+        "up": {
+          "texture": "#lamp_glass"
+        },
+        "down": {
+          "texture": "#lamp_glass"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        9,
+        4
+      ],
+      "to": [
+        15,
+        11,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lamp_glass"
+        },
+        "south": {
+          "texture": "#lamp_glass"
+        },
+        "east": {
+          "texture": "#lamp_glass"
+        },
+        "west": {
+          "texture": "#lamp_glass"
+        },
+        "up": {
+          "texture": "#lamp_glass"
+        },
+        "down": {
+          "texture": "#lamp_glass"
+        }
+      }
+    }
+  ]
+}

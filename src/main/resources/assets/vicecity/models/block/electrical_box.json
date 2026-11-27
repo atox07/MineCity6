@@ -1,0 +1,107 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "orange_paint": "vicecity:block/orange_paint",
+    "planter_stone": "vicecity:block/planter_stone",
+    "steel": "vicecity:block/steel",
+    "particle": "vicecity:block/orange_paint"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        3
+      ],
+      "to": [
+        14,
+        15,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        2
+      ],
+      "to": [
+        12,
+        12,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#planter_stone"
+        },
+        "south": {
+          "texture": "#planter_stone"
+        },
+        "east": {
+          "texture": "#planter_stone"
+        },
+        "west": {
+          "texture": "#planter_stone"
+        },
+        "up": {
+          "texture": "#planter_stone"
+        },
+        "down": {
+          "texture": "#planter_stone"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        7,
+        1
+      ],
+      "to": [
+        10,
+        9,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#orange_paint"
+        },
+        "south": {
+          "texture": "#orange_paint"
+        },
+        "east": {
+          "texture": "#orange_paint"
+        },
+        "west": {
+          "texture": "#orange_paint"
+        },
+        "up": {
+          "texture": "#orange_paint"
+        },
+        "down": {
+          "texture": "#orange_paint"
+        }
+      }
+    }
+  ]
+}

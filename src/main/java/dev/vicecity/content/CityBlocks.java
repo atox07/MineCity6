@@ -24,6 +24,7 @@ public final class CityBlocks {
     private static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, ViceCity.ID);
     private static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, ViceCity.ID);
     private static final Map<String, RegistryObject<Block>> PALETTE = new LinkedHashMap<>();
+    static final RegistryObject<Item> CATALOG_ICON = ITEMS.register("city_catalog", () -> new Item(new Item.Properties()));
 
     static {
         cubes(0, "asphalt", "paint_white", "paint_gold", "paint_blue", "sidewalk", "curb", "pavers",
@@ -46,7 +47,26 @@ public final class CityBlocks {
         object("table", 0, true, new int[]{1, 10, 1, 15, 13, 15}, new int[]{6, 0, 6, 10, 10, 10});
         object("cot", 0, true, new int[]{0, 0, 0, 16, 9, 16});
         object("sink", 0, true, new int[]{2, 0, 2, 14, 13, 14});
-        for (String badge : new String[]{"hotel", "apartment", "shop", "market", "fuel", "office", "parking"}) {
+        cubes(0, "panel_indigo", "panel_sand", "cladding_steel", "road_concrete");
+        cubes(12, "neon_violet");
+        object("dumpster", 0, true, new int[]{1,1,2,15,15,14});
+        object("promenade_bench", 0, true, new int[]{0,5,2,16,8,14}, new int[]{0,8,12,16,13,14});
+        object("hydrant", 0, true, new int[]{4,0,4,12,14,12});
+        object("barrier", 0, true, new int[]{0,0,3,16,12,13});
+        object("road_sign", 0, true, new int[]{6,0,6,10,16,10});
+        object("electrical_box", 0, true, new int[]{2,0,2,14,15,14});
+        object("air_conditioner", 0, true, new int[]{1,0,2,15,11,14});
+        object("planter_tropical", 0, true, new int[]{0,0,2,16,11,14});
+        object("parasol", 0, false, new int[]{0,11,0,16,16,16});
+        object("lounger", 0, true, new int[]{3,0,0,13,5,16}, new int[]{3,5,11,13,9,16});
+        object("bus_shelter", 4, true, new int[]{0,14,0,16,16,16}, new int[]{0,0,12,16,14,16});
+        object("neon_blade", 12, false, new int[]{1,2,5,15,14,11});
+        object("parking_meter", 0, true, new int[]{5,0,5,11,16,11});
+        object("guardrail", 0, true, new int[]{0,0,6,16,13,10});
+        object("guardrail_cross", 0, true, new int[]{6,0,0,10,13,16});
+        object("dune_grass", 0, false, new int[]{1,0,3,15,13,13});
+        for (String badge : new String[]{"hotel", "apartment", "shop", "market", "fuel", "office", "parking",
+                "pelican", "marina", "tower", "works"}) {
             object("sign_" + badge, 8, false, new int[]{0, 0, 2, 16, 16, 14});
         }
     }

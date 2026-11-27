@@ -1,5 +1,15 @@
 # Progress
 
+## 0.2.0
+
+- Added the Vice City Creative tab with a custom sunset skyline icon and automatic namespace-based item population.
+- Expanded the map to 1024 × 1024 with eight district layers, 58 new parcels and the 24 original parcels. Added dunes, canal crossings, the marina, the Coastal Expressway viaduct and Cypress Circle.
+- Added 25 block definitions for signage, fixtures, roadside details and building materials, plus the catalog item.
+- Added 79 road segments, bringing the combined graph to 110 roads, 274 directed lanes, 732 pedestrian edges and 94 POIs. Retained all original graph records.
+- Shipped the new geometry in a separate dimension and retained explicit access to the legacy city.
+- Verified resource and layout consistency, graph connectivity and legacy resource retention. Compiled the Java sources against the installed Forge 52.1.0 libraries and inspected the resulting verification JAR for production mapping compatibility. The full mod startup, migration of a live save, rendering, and interior walkthroughs are pending in-game verification.
+- Exercised the actual MetroWorld painters in an isolated Java probe with a substitute block palette. Checked the new arrival point, canal water, a bridge, an elevated span and tower entrances and roofs. Sampled single-column output matched the chunk painter at the same coordinates.
+
 ## 0.1.1
 
 - Fixed the Forge 52.1.0 startup linkage error by keeping official Mojang names in the distributed JAR.

@@ -11,7 +11,7 @@ import net.minecraft.server.level.ServerPlayer;
 final class CityArrival {
     private CityArrival() {}
 
-    static boolean teleport(ServerPlayer player, ServerLevel level, Point arrival) {
+    static boolean teleport(ServerPlayer player, ServerLevel level, Point arrival, float yaw, String welcome) {
         for (int radius = 0; radius <= 6; radius++) {
             for (int dz = -radius; dz <= radius; dz++) {
                 for (int dx = -radius; dx <= radius; dx++) {
@@ -19,12 +19,12 @@ final class CityArrival {
                     BlockPos feet = new BlockPos(arrival.x() + dx, arrival.y(), arrival.z() + dz);
                     if (!safe(level, feet)) continue;
                     if (!player.teleportTo(level, feet.getX() + 0.5, feet.getY(),
-                            feet.getZ() + 0.5, Set.of(), -90F, 0F)) {
+                            feet.getZ() + 0.5, Set.of(), yaw, 0F)) {
                         player.sendSystemMessage(Component.translatable("command.vicecity.blocked"));
                         return false;
                     }
                     player.resetFallDistance();
-                    player.sendSystemMessage(Component.translatable("command.vicecity.arrived"));
+                    player.sendSystemMessage(Component.translatable(welcome));
                     return true;
                 }
             }

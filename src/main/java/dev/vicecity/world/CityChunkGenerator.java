@@ -1,9 +1,11 @@
 package dev.vicecity.world;
 
 import com.mojang.serialization.MapCodec;
+import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import dev.vicecity.ViceCity;
 import dev.vicecity.city.CityLayout;
+import dev.vicecity.city.MetroLayout;
 import java.util.Arrays;
 import java.util.EnumSet;
 import java.util.List;
@@ -32,7 +34,9 @@ import net.minecraftforge.registries.DeferredRegister;
 
 public final class CityChunkGenerator extends ChunkGenerator {
     public static final MapCodec<CityChunkGenerator> CODEC = RecordCodecBuilder.mapCodec(instance ->
-            instance.group(BiomeSource.CODEC.fieldOf("biome_source").forGetter(CityChunkGenerator::getBiomeSource))
+            instance.group(BiomeSource.CODEC.fieldOf("biome_source").forGetter(CityChunkGenerator::getBiomeSource),
+                            Codec.intRange(1, 2).optionalFieldOf("layout_version", 1)
+                                    .forGetter(generator -> generator.layout.schemaVersion()))
                     .apply(instance, CityChunkGenerator::new));
     public static final DeferredRegister<MapCodec<? extends ChunkGenerator>> REGISTRY =
             DeferredRegister.create(Registries.CHUNK_GENERATOR, ViceCity.ID);
@@ -43,11 +47,13 @@ public final class CityChunkGenerator extends ChunkGenerator {
 
     private final CityLayout layout;
     private final District district;
+    private final MetroWorld metro;
 
-    private CityChunkGenerator(BiomeSource biomes) {
+    private CityChunkGenerator(BiomeSource biomes, int layoutVersion) {
         super(biomes);
-        layout = CityLayout.demo();
-        district = new District(layout);
+        district = new District(CityLayout.demo());
+        layout = layoutVersion == 2 ? MetroLayout.city().network() : CityLayout.demo();
+        metro = layoutVersion == 2 ? new MetroWorld(MetroLayout.city(), district) : null;
     }
 
     @Override
@@ -68,9 +74,9 @@ public final class CityChunkGenerator extends ChunkGenerator {
             }
         };
         for (int x = x0; x < x0 + 16; x++) {
-            for (int z = z0; z < z0 + 16; z++) district.ground(canvas, x, z);
+            for (int z = z0; z < z0 + 16; z++) ground(canvas, x, z);
         }
-        district.details(canvas, pos.x, pos.z);
+        details(canvas, pos.x, pos.z);
         Heightmap.primeHeightmaps(chunk, EnumSet.of(Heightmap.Types.WORLD_SURFACE_WG, Heightmap.Types.OCEAN_FLOOR_WG));
         return CompletableFuture.completedFuture(chunk);
     }
@@ -101,9 +107,19 @@ public final class CityChunkGenerator extends ChunkGenerator {
                 if (index >= 0 && index < states.length) states[index] = material;
             }
         };
-        district.ground(canvas, x, z);
-        district.details(canvas, x >> 4, z >> 4);
+        ground(canvas, x, z);
+        details(canvas, x >> 4, z >> 4);
         return states;
+    }
+
+    private void ground(ChunkCanvas canvas, int x, int z) {
+        if (metro == null) district.ground(canvas, x, z);
+        else metro.ground(canvas, x, z);
+    }
+
+    private void details(ChunkCanvas canvas, int x, int z) {
+        if (metro == null) district.details(canvas, x, z);
+        else metro.details(canvas, x, z);
     }
 
     @Override public int getMinY() { return 0; }

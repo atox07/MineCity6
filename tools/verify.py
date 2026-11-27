@@ -9,6 +9,7 @@ import zlib
 
 from make_assets import CUBES, DETAILS, OBJECTS, SIGNS
 from make_layout import OUTPUT, build
+from metro_assets import extend
 
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "src/main/resources"
@@ -121,6 +122,7 @@ def layout():
 
 
 def assets():
+    extend()
     registered = set(CUBES) | set(OBJECTS) | {"sign_" + name for name in SIGNS}
     texture_ids = set(CUBES) | set(DETAILS) | {"sign_" + name for name in SIGNS}
     languages = read(ASSETS / "lang/en_us.json")
@@ -129,9 +131,12 @@ def assets():
     assert {p.stem for p in (ASSETS / "textures/block").glob("*.png")} == texture_ids
     java = ROOT / "src/main/java"
     content = (java / "dev/vicecity/content/CityBlocks.java").read_text(encoding="utf-8")
-    registry_literals = set(re.findall(r'"([a-z_]+)"', content)) - {"sign_"}
+    registry_literals = set(re.findall(r'"([a-z_]+)"', content)) - {"sign_", "city_catalog"}
     registry_assets = {name for name in registry_literals if name not in SIGNS}
     assert registry_assets | {"sign_" + name for name in SIGNS} == registered
+    assert languages["item_group.vicecity.catalog"] == "Vice City"
+    assert read(ASSETS / "models/item/city_catalog.json")["textures"]["layer0"] == "vicecity:item/city_catalog"
+    assert (ASSETS / "textures/item/city_catalog.png").read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"
     for source in java.rglob("*.java"):
         for name in re.findall(r'\bstate\("([a-z_]+)"\)', source.read_text(encoding="utf-8")):
             assert name in registered, (source.name, name)
@@ -167,6 +172,9 @@ def config():
         ns, name = id_.split(":")
         assert (RES / f"data/{ns}/{folder}/{name}.json").is_file()
     assert read(RES / "data/vicecity/dimension_type/coast.json")["height"] == read(OUTPUT)["height"]
+    metro = read(RES / "data/vicecity/dimension/vice_city_v2.json")
+    assert metro["generator"]["layout_version"] == 2
+    assert "layout_version" not in dimension["generator"]
     workflow = (ROOT / ".github/workflows/build.yml").read_text(encoding="utf-8")
     trigger = workflow.split("\non:\n", 1)[1].split("\n\n", 1)[0]
     assert trigger.strip() == "workflow_dispatch:"
@@ -183,7 +191,9 @@ def config():
 
 
 if __name__ == "__main__":
+    from verify_metro import verify_metro
     layout()
+    verify_metro()
     assets()
     config()
 

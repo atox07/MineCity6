@@ -17,7 +17,9 @@ public record CityLayout(
         Map<String, List<Integer>> mapLayers) {
 
     public CityLayout {
-        if (schemaVersion != 1) throw new IllegalArgumentException("Unsupported city layout version: " + schemaVersion);
+        if (schemaVersion != 1 && schemaVersion != 2) {
+            throw new IllegalArgumentException("Unsupported city layout version: " + schemaVersion);
+        }
         mapBounds = List.copyOf(mapBounds);
         axesX = List.copyOf(axesX);
         axesZ = List.copyOf(axesZ);
@@ -30,8 +32,8 @@ public record CityLayout(
         footpaths = List.copyOf(footpaths);
         spawns = List.copyOf(spawns);
         pois = List.copyOf(pois);
-        mapLayers = Map.of("promenade", List.copyOf(mapLayers.get("promenade")),
-                "arrivalPlaza", List.copyOf(mapLayers.get("arrivalPlaza")), "pier", List.copyOf(mapLayers.get("pier")));
+        mapLayers = mapLayers.entrySet().stream().collect(java.util.stream.Collectors.toUnmodifiableMap(
+                Map.Entry::getKey, entry -> List.copyOf(entry.getValue())));
     }
 
     public static CityLayout demo() { return Demo.LAYOUT; }

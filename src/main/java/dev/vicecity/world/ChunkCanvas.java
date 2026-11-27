@@ -26,5 +26,10 @@ public abstract class ChunkCanvas {
     }
 
     protected abstract void write(int x, int y, int z, BlockState material);
+
+    final int minX() { return minX; }
+    final int maxX() { return maxX; }
+    final int minZ() { return minZ; }
+    final int maxZ() { return maxZ; }
 }
 

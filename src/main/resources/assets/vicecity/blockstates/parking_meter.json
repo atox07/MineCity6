@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "vicecity:block/parking_meter"
+    }
+  }
+}

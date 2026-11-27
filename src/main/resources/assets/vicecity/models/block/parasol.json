@@ -1,0 +1,138 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "canopy_cloth": "vicecity:block/canopy_cloth",
+    "steel": "vicecity:block/steel",
+    "particle": "vicecity:block/canopy_cloth"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        0,
+        7
+      ],
+      "to": [
+        9,
+        12,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        11,
+        0
+      ],
+      "to": [
+        16,
+        13,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#canopy_cloth"
+        },
+        "south": {
+          "texture": "#canopy_cloth"
+        },
+        "east": {
+          "texture": "#canopy_cloth"
+        },
+        "west": {
+          "texture": "#canopy_cloth"
+        },
+        "up": {
+          "texture": "#canopy_cloth"
+        },
+        "down": {
+          "texture": "#canopy_cloth"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        13,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#canopy_cloth"
+        },
+        "south": {
+          "texture": "#canopy_cloth"
+        },
+        "east": {
+          "texture": "#canopy_cloth"
+        },
+        "west": {
+          "texture": "#canopy_cloth"
+        },
+        "up": {
+          "texture": "#canopy_cloth"
+        },
+        "down": {
+          "texture": "#canopy_cloth"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        14,
+        5
+      ],
+      "to": [
+        11,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#canopy_cloth"
+        },
+        "south": {
+          "texture": "#canopy_cloth"
+        },
+        "east": {
+          "texture": "#canopy_cloth"
+        },
+        "west": {
+          "texture": "#canopy_cloth"
+        },
+        "up": {
+          "texture": "#canopy_cloth"
+        },
+        "down": {
+          "texture": "#canopy_cloth"
+        }
+      }
+    }
+  ]
+}

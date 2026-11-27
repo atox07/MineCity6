@@ -1,0 +1,138 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "canopy_cloth": "vicecity:block/canopy_cloth",
+    "steel": "vicecity:block/steel",
+    "particle": "vicecity:block/canopy_cloth"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        2,
+        0
+      ],
+      "to": [
+        13,
+        5,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#canopy_cloth"
+        },
+        "south": {
+          "texture": "#canopy_cloth"
+        },
+        "east": {
+          "texture": "#canopy_cloth"
+        },
+        "west": {
+          "texture": "#canopy_cloth"
+        },
+        "up": {
+          "texture": "#canopy_cloth"
+        },
+        "down": {
+          "texture": "#canopy_cloth"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        5,
+        11
+      ],
+      "to": [
+        13,
+        9,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#canopy_cloth"
+        },
+        "south": {
+          "texture": "#canopy_cloth"
+        },
+        "east": {
+          "texture": "#canopy_cloth"
+        },
+        "west": {
+          "texture": "#canopy_cloth"
+        },
+        "up": {
+          "texture": "#canopy_cloth"
+        },
+        "down": {
+          "texture": "#canopy_cloth"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        2
+      ],
+      "to": [
+        6,
+        2,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    },
+    {
+      "from": [
+        10,
+        0,
+        2
+      ],
+      "to": [
+        12,
+        2,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    }
+  ]
+}
