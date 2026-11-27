@@ -1,0 +1,106 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "upholstery": "vicecity:block/upholstery",
+    "woven_wood": "vicecity:block/woven_wood",
+    "particle": "vicecity:block/upholstery"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        1
+      ],
+      "to": [
+        16,
+        4,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#woven_wood"
+        },
+        "south": {
+          "texture": "#woven_wood"
+        },
+        "east": {
+          "texture": "#woven_wood"
+        },
+        "west": {
+          "texture": "#woven_wood"
+        },
+        "up": {
+          "texture": "#woven_wood"
+        },
+        "down": {
+          "texture": "#woven_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        1
+      ],
+      "to": [
+        16,
+        8,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#upholstery"
+        },
+        "south": {
+          "texture": "#upholstery"
+        },
+        "east": {
+          "texture": "#upholstery"
+        },
+        "west": {
+          "texture": "#upholstery"
+        },
+        "up": {
+          "texture": "#upholstery"
+        },
+        "down": {
+          "texture": "#upholstery"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        12
+      ],
+      "to": [
+        16,
+        15,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#upholstery"
+        },
+        "south": {
+          "texture": "#upholstery"
+        },
+        "east": {
+          "texture": "#upholstery"
+        },
+        "west": {
+          "texture": "#upholstery"
+        },
+        "up": {
+          "texture": "#upholstery"
+        },
+        "down": {
+          "texture": "#upholstery"
+        }
+      }
+    }
+  ]
+}

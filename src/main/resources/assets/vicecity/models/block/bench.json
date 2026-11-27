@@ -1,0 +1,138 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "steel": "vicecity:block/steel",
+    "woven_wood": "vicecity:block/woven_wood",
+    "particle": "vicecity:block/steel"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        5,
+        3
+      ],
+      "to": [
+        15,
+        9,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#woven_wood"
+        },
+        "south": {
+          "texture": "#woven_wood"
+        },
+        "east": {
+          "texture": "#woven_wood"
+        },
+        "west": {
+          "texture": "#woven_wood"
+        },
+        "up": {
+          "texture": "#woven_wood"
+        },
+        "down": {
+          "texture": "#woven_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        4,
+        5,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        0,
+        4
+      ],
+      "to": [
+        14,
+        5,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        9,
+        11
+      ],
+      "to": [
+        15,
+        15,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#woven_wood"
+        },
+        "south": {
+          "texture": "#woven_wood"
+        },
+        "east": {
+          "texture": "#woven_wood"
+        },
+        "west": {
+          "texture": "#woven_wood"
+        },
+        "up": {
+          "texture": "#woven_wood"
+        },
+        "down": {
+          "texture": "#woven_wood"
+        }
+      }
+    }
+  ]
+}

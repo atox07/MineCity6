@@ -1,0 +1,107 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "leaf": "vicecity:block/leaf",
+    "leaf_dark": "vicecity:block/leaf_dark",
+    "planter_stone": "vicecity:block/planter_stone",
+    "particle": "vicecity:block/leaf"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#planter_stone"
+        },
+        "south": {
+          "texture": "#planter_stone"
+        },
+        "east": {
+          "texture": "#planter_stone"
+        },
+        "west": {
+          "texture": "#planter_stone"
+        },
+        "up": {
+          "texture": "#planter_stone"
+        },
+        "down": {
+          "texture": "#planter_stone"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        8,
+        3
+      ],
+      "to": [
+        13,
+        13,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leaf"
+        },
+        "south": {
+          "texture": "#leaf"
+        },
+        "east": {
+          "texture": "#leaf"
+        },
+        "west": {
+          "texture": "#leaf"
+        },
+        "up": {
+          "texture": "#leaf"
+        },
+        "down": {
+          "texture": "#leaf"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        13,
+        5
+      ],
+      "to": [
+        11,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leaf_dark"
+        },
+        "south": {
+          "texture": "#leaf_dark"
+        },
+        "east": {
+          "texture": "#leaf_dark"
+        },
+        "west": {
+          "texture": "#leaf_dark"
+        },
+        "up": {
+          "texture": "#leaf_dark"
+        },
+        "down": {
+          "texture": "#leaf_dark"
+        }
+      }
+    }
+  ]
+}

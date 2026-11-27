@@ -1,0 +1,74 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "ceramic": "vicecity:block/ceramic",
+    "woven_wood": "vicecity:block/woven_wood",
+    "particle": "vicecity:block/ceramic"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        3
+      ],
+      "to": [
+        15,
+        11,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#woven_wood"
+        },
+        "south": {
+          "texture": "#woven_wood"
+        },
+        "east": {
+          "texture": "#woven_wood"
+        },
+        "west": {
+          "texture": "#woven_wood"
+        },
+        "up": {
+          "texture": "#woven_wood"
+        },
+        "down": {
+          "texture": "#woven_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        11,
+        2
+      ],
+      "to": [
+        16,
+        14,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ceramic"
+        },
+        "south": {
+          "texture": "#ceramic"
+        },
+        "east": {
+          "texture": "#ceramic"
+        },
+        "west": {
+          "texture": "#ceramic"
+        },
+        "up": {
+          "texture": "#ceramic"
+        },
+        "down": {
+          "texture": "#ceramic"
+        }
+      }
+    }
+  ]
+}

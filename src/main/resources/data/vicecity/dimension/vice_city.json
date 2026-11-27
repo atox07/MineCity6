@@ -1,0 +1,7 @@
+{
+  "type": "vicecity:coast",
+  "generator": {
+    "type": "vicecity:urban",
+    "biome_source": {"type": "minecraft:fixed", "biome": "vicecity:tropical_coast"}
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "shelf_goods": "vicecity:block/shelf_goods",
+    "steel": "vicecity:block/steel",
+    "woven_wood": "vicecity:block/woven_wood",
+    "particle": "vicecity:block/shelf_goods"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        1,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#woven_wood"
+        },
+        "south": {
+          "texture": "#woven_wood"
+        },
+        "east": {
+          "texture": "#woven_wood"
+        },
+        "west": {
+          "texture": "#woven_wood"
+        },
+        "up": {
+          "texture": "#woven_wood"
+        },
+        "down": {
+          "texture": "#woven_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5,
+        2
+      ],
+      "to": [
+        15,
+        6,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#woven_wood"
+        },
+        "south": {
+          "texture": "#woven_wood"
+        },
+        "east": {
+          "texture": "#woven_wood"
+        },
+        "west": {
+          "texture": "#woven_wood"
+        },
+        "up": {
+          "texture": "#woven_wood"
+        },
+        "down": {
+          "texture": "#woven_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        10,
+        2
+      ],
+      "to": [
+        15,
+        11,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#woven_wood"
+        },
+        "south": {
+          "texture": "#woven_wood"
+        },
+        "east": {
+          "texture": "#woven_wood"
+        },
+        "west": {
+          "texture": "#woven_wood"
+        },
+        "up": {
+          "texture": "#woven_wood"
+        },
+        "down": {
+          "texture": "#woven_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        15,
+        2
+      ],
+      "to": [
+        15,
+        16,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#woven_wood"
+        },
+        "south": {
+          "texture": "#woven_wood"
+        },
+        "east": {
+          "texture": "#woven_wood"
+        },
+        "west": {
+          "texture": "#woven_wood"
+        },
+        "up": {
+          "texture": "#woven_wood"
+        },
+        "down": {
+          "texture": "#woven_wood"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        2,
+        16,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        16,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        1,
+        4
+      ],
+      "to": [
+        13,
+        4,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#shelf_goods"
+        },
+        "down": {
+          "texture": "#shelf_goods"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        6,
+        4
+      ],
+      "to": [
+        13,
+        9,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#shelf_goods"
+        },
+        "down": {
+          "texture": "#shelf_goods"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        11,
+        4
+      ],
+      "to": [
+        13,
+        14,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#shelf_goods",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#shelf_goods"
+        },
+        "down": {
+          "texture": "#shelf_goods"
+        }
+      }
+    }
+  ]
+}
